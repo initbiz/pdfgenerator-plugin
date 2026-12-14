@@ -28,3 +28,5 @@
     - "Fix static analysis errors"
 1.2.4:
     - "Fix TypeError when downloading a PDF caused by settings stored as strings"
+1.2.5:
+    - "Allow composer/installers 2"
